@@ -1,0 +1,83 @@
+CHALÉ MANDALA DE PEDRA
+São Thomé das Letras, Minas Gerais
+Proposta de site da King Web para avaliação do proprietário
+
+COMO ABRIR
+
+Extraia a pasta Mandala-de-Pedra e abra index.html no navegador.
+Para editar, abra a pasta inteira no VS Code. O Live Server é opcional.
+As fotos, fontes e ilustrações já acompanham o projeto. Não há compilação,
+serviço de banco de dados, instalação ou script para baixar fotos.
+
+Para apresentar, comece na capa. Troque as imagens pelas miniaturas e use
+“Conhecer o chalé”. Clique no desenho da casa para revelar a placa, a janela,
+a porta e a rede. O botão de reprodução inicia uma sequência automática.
+A galeria permite navegar por toque e pelas teclas de direção. Esc fecha a foto.
+
+NOVIDADES
+
+Ao recarregar a capa, o título aparece letra por letra. As fotos de fundo
+ficam fixas durante a rolagem. As animações de entrada respeitam a
+preferência de reduzir movimento configurada no aparelho.
+No fim da página inicial e na página de localização, toque nos nomes
+do mapa ilustrativo para abrir as fotos. Use Traçar rota para abrir
+a ficha de destino no Google Maps. O desenho não está em escala.
+Se o navegador bloquear a cópia, selecione e copie o endereço à mão.
+Este site não tem painel administrativo.
+
+ARQUIVOS
+
+index.html                  Página inicial e formulário de consulta
+chale.html                  Comodidades e apresentação da casa
+espacos.html                Visão geral dos quatro ambientes
+quarto-1.html               Primeiro dormitório
+quarto-2.html               Segundo dormitório
+cozinha.html                Cozinha e mesa de refeições
+area-externa.html           Varanda e jardim
+experiencias.html           Cachoeira, centro e mirante
+galeria.html                25 imagens, com filtros e ampliação
+localizacao.html            Endereço, mapa ilustrado, rota e contato
+reservas.html               Datas, hóspedes e consulta pelo WhatsApp
+creditos.html               Autoria e licenças das imagens da região
+css/style.css               Estilos e regras de adaptação das telas
+js/site.js                  Menu, calendário, galeria e consulta
+img/                        Fotos WebP, marca, casa e mapa em SVG
+img/media/ e img/mini/      Versões menores das fotografias
+img/fotos.json              Fotografias e endereços de origem, para referência
+fontes/                     Fontes locais e licenças de uso
+
+RESERVAS
+
+O calendário usa o dia de São Paulo, bloqueia o passado e exige a saída
+depois da entrada. A consulta aceita de uma a quatro pessoas. Nome e
+observações são opcionais. O site abre o WhatsApp com uma mensagem.
+O visitante decide se vai enviá-la. Não há consulta de vagas em tempo real,
+bloqueio de datas, gravação de cadastros ou processamento de pagamentos.
+O WhatsApp e o Google Maps precisam de internet.
+
+ANTES DE TORNAR O SITE PÚBLICO
+
+1. Confirme o WhatsApp (11) 98727-2894, a capacidade, as distâncias,
+as comodidades e a identificação das fotos dos dois quartos. O projeto
+trata a hospedagem como uma única casa. A numeração dos quartos é editorial.
+Para trocar o telefone, substitua 5511987272894 e o número visível em todos
+os arquivos HTML. O botão de consulta lê o atributo data-number do formulário.
+2. Confirme com os titulares a autorização para uso comercial das 20
+fotografias do chalé. Os arquivos acompanham esta proposta para avaliação.
+Use fotos próprias ou autorizadas na publicação. Ao trocar uma foto,
+atualize também as versões menores com o mesmo nome.
+3. Mantenha a atribuição das cinco fotos de São Thomé em creditos.html.
+A fotografia de abertura retrata o município. Ela não representa uma
+promessa da vista a partir da varanda.
+4. Confira com o proprietário se a ficha do Google Maps aponta para a
+entrada usada pelos hóspedes. O endereço anunciado não informa o número.
+Revise o texto de privacidade e o telefone.
+5. A proposta está marcada como noindex, nofollow. Após a aprovação do
+cliente, revise essa marcação e o crédito da proposta no rodapé das páginas.
+
+REFERÊNCIAS
+
+https://www.airbnb.com.br/rooms/1173474113707312891
+https://www.booking.com/hotel/br/chale-mandala-de-pedra.pt-br.html
+https://chale-mandala-de-pedra.minas-gerais-hotels.com/pt/
+A autoria das demais imagens está detalhada na página de créditos.
